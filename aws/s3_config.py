@@ -1,0 +1,1 @@
+# AWS is not configured in this local project. Set up S3 later with secure IAM permissions.\nS3_BUCKET = None\nBRONZE_PREFIX = 'bronze/'\nSILVER_PREFIX = 'silver/'\nGOLD_PREFIX = 'gold/'\n

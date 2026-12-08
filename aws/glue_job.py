@@ -1,0 +1,1 @@
+# AWS Glue adaptation placeholder only. Not executed in AWS.\n# Replace local SparkSession setup with GlueContext/Job and read/write S3 paths.\n
